@@ -38,7 +38,9 @@ Solo ora (nessun meteo, data o stagione):
 
 ## Installazione
 
-### Con HACS (consigliata)
+### Con HACS / Marketplace (consigliata)
+
+Da Home Assistant 2026.11 HACS e' il **Marketplace** integrato (Impostazioni > Marketplace).
 
 1. Clicca il pulsante qui sotto per aprire il repository in HACS (se non funziona, procedi a mano con i punti seguenti):
 
@@ -165,7 +167,7 @@ Vedi [CHANGELOG.md](CHANGELOG.md). Ultima versione: **1.0.0**.
 
 **Clock Strip Card** is a Lovelace card for Home Assistant showing, on a single responsive row, the date, the season icon, the time, a weather icon and the indoor and outdoor temperatures. It scales with the card width (CSS container queries), has a visual editor, uses the Home Assistant language and time zone, and needs no other card.
 
-- **Install with HACS**: click the My Home Assistant button at the top of this page, or manually: three-dot menu > Custom repositories > `https://github.com/Simonz82/date_hours_meteo` > type *Dashboard*, then download "Clock Strip Card". **Manual**: copy `shc-clock-strip-card.js` to `/config/www/` and add `/local/shc-clock-strip-card.js` as a JavaScript module resource.
+- **Install with HACS / Marketplace** (from Home Assistant 2026.11 HACS is the built-in **Marketplace**, Settings > Marketplace): click the My Home Assistant button at the top of this page, or manually: three-dot menu > Custom repositories > `https://github.com/Simonz82/date_hours_meteo` > type *Dashboard*, then download "Clock Strip Card". **Manual**: copy `shc-clock-strip-card.js` to `/config/www/` and add `/local/shc-clock-strip-card.js` as a JavaScript module resource.
 - **Weather icons**: copy the SVGs from `www/ic/weather_icons/animated/` to `/config/www/weather_icons/` (otherwise built-in `mdi:` icons are used).
 - **Options** are listed in the table above (same names and defaults): `indoor_entity`, `outdoor_entity`, `weather_entity`, `season_entity`, `show_date`, `show_seconds`, `show_season`, `show_weather`, `transparent`, `season_images`, `weather_icons`.
 - The original **button-card + layout-card** version is kept in this repository (see "Versione classica").
